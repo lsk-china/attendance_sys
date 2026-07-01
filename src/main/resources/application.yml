@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: attendance_sys
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: root
+
+
+app:
+  model-path: /home/lsk/IdeaProjects/attendance_sys/models
